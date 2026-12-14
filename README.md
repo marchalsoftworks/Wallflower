@@ -4,6 +4,20 @@
 **Modern creativity. Classic computing.**
 
 Wallflower is a Windows application designed exclusively for creating, customizing and converting modern photographs, illustrations and digital artwork into Apple IIGS desktop wallpapers.
+## Screenshots
+
+### Wallflower Application
+
+![Wallflower Application](screenshots/Wallflower%20Application.png)
+
+### Wallpaper Running in Crossrunner
+
+![Crossrunner](screenshots/Sunflower%20crossrunner.png)
+
+### Wallpaper Running on a Real Apple IIGS
+
+![Apple IIGS](screenshots/Apple%20IIgs%20Sunflower%20Mosaic%20Display.png)
+
 
 ## Features
 
