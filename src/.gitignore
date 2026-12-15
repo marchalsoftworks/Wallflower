@@ -1,0 +1,25 @@
+# Visual Studio and .NET generated files
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pubxml.user
+publish/
+
+# Locally restored artwork and font
+/StyleReferences/
+/Fonts/*.ttf
+/Fonts/*.otf
+/MarchalSoftWorks.png
+/MarchalSoftWorks.Dark.png
+
+# Local historical test fixtures and generated outputs
+/Verification/*.png
+/Verification/*.jpg
+/Verification/*.bin
+/Verification/*.image
+/Verification/*.raw
+/Verification/__pycache__/
