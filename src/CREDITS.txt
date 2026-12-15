@@ -1,0 +1,43 @@
+WALLFLOWER
+A Wallpaper Studio for the Apple IIGS
+
+Developed by MarchalSoftWorks
+Copyright (c) 2026 MarchalSoftWorks
+https://marchalsoftworks.wixsite.com/wallflower
+
+SPECIAL THANKS
+
+Crossrunner - Ian Brumby
+Apple IIGS emulation and wallpaper testing.
+https://www.crossrunner.gs/
+
+DeskMaker - Rolf Braun
+Displaying custom wallpapers on the GS/OS desktop.
+
+CiderPress II - Andy McFadden and contributors
+Transferring wallpaper files to Apple II disk images.
+https://github.com/fadden/CiderPress2
+
+Print Char 21 - Kreative Software
+Typography used in Wallflower.
+https://www.kreativekorp.com/software/fonts/apple2/
+
+Microsoft .NET - Microsoft and .NET contributors
+The runtime and desktop framework used by Wallflower.
+https://dotnet.microsoft.com/
+
+And to the Apple II community for its continued curiosity,
+creativity, and dedication to keeping these computers alive.
+
+THIRD-PARTY LICENSES
+
+See the included Fonts and Licenses folders for font licensing,
+.NET license terms, and third-party notices. These terms remain
+applicable to their respective components.
+
+Acknowledgments do not imply affiliation or endorsement.
+MarchalSoftWorks is independent and is not affiliated with Apple Inc.
+
+Built for the IIGS. Only for the IIGS.
+
+Apple II Forever.

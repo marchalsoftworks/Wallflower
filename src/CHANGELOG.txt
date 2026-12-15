@@ -1,0 +1,34 @@
+WALLFLOWER - CHANGELOG
+MarchalSoftWorks
+
+BETA 1.0.4
+Public beta release baseline
+
+Features included in this release:
+- Import JPG and PNG images, including drag-and-drop.
+- Crop, rotate and straighten images before conversion.
+- Apply creative filters and image adjustments.
+- Preview Original, Filtered and IIGS Converted images.
+- Compare all three views and save comparisons as PNG or JPEG.
+- Preview wallpaper placement with a simulated GS/OS Finder overlay.
+- Convert images into 640 x 200 DeskMaker-compatible wallpapers.
+- Export wallpaper files in Apple Preferred Format (.image).
+- Windows x64 distribution with the .NET runtime included.
+
+Release documentation:
+- Quick-start README and detailed PDF user guide.
+- Instructions for transferring wallpapers using CiderPress II
+  and applying them in GS/OS using DeskMaker.
+- Credits and third-party license notices.
+
+BETA STATUS
+Wallflower is beta software. Feedback, bug reports and suggestions
+are welcome.
+
+Website: https://marchalsoftworks.wixsite.com/wallflower
+Email: marchalsoftworks@gmail.com
+
+Copyright (c) 2026 MarchalSoftWorks.
+
+Built for the IIGS. Only for the IIGS.
+Apple II Forever.

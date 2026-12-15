@@ -1,0 +1,25 @@
+WALLFLOWER - OUR PHILOSOPHY ON SHARING
+MarchalSoftWorks
+
+Wallflower was created in the spirit of curiosity, experimentation and the
+sharing of knowledge.
+
+You are welcome to explore our source code, learn from it, improve it or use
+it as the foundation for your own projects under the terms of the MIT license.
+
+If you create something based on our work, we kindly ask that you acknowledge
+where it began. Likewise, if you contribute improvements to Wallflower that
+we incorporate into the project, we will acknowledge your contributions.
+
+We believe that credit should be given where credit is due, and that sharing
+knowledge benefits the entire Apple IIGS community.
+
+We would rather inspire someone to create something better than prevent them
+from trying.
+
+Share knowledge. Give credit. Encourage curiosity.
+
+This statement expresses our values and does not impose additional conditions
+on the MIT license. Third-party materials retain their respective terms.
+
+Apple II Forever.

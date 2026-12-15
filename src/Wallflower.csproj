@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.4-rc.3</Version>
+    <AssemblyName>Wallflower</AssemblyName>
+    <ApplicationIcon>Wallflower.ico</ApplicationIcon>
+    <Product>Wallflower Beta 1.0.4 · RC3</Product>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <RootNamespace>IIgsWallpaperStudio</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Fonts/PrintChar21.ttf" />
+    <None Update="Fonts/*.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Resource Include="MarchalSoftWorks.png;MarchalSoftWorks.Dark.png" />
+    <EmbeddedResource Include="Core\BlueNoise32.bin" LogicalName="IIgsWallpaperStudio.BlueNoise32.bin" />
+    <None Update="StyleReferences\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

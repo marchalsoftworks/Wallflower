@@ -1,0 +1,26 @@
+WALLFLOWER
+A Wallpaper Studio for the Apple IIGS
+
+CONTRIBUTORS
+============
+
+Original development
+--------------------
+MarchalSoftWorks - Original design and development of Wallflower.
+
+Community contributions
+-----------------------
+This section will grow as community contributions are incorporated
+into Wallflower.
+
+We welcome improvements to code, documentation, translations, testing,
+and other aspects of the project. We aim to acknowledge contributors
+by their preferred name or handle, with their permission.
+
+Third-party software and resources are acknowledged in CREDITS.txt.
+Please see LICENSE.txt for licensing terms and SHARING.txt for our
+philosophy on sharing and collaboration.
+
+Share knowledge. Give credit. Encourage curiosity.
+
+Apple II Forever.
