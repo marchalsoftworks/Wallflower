@@ -21,6 +21,12 @@ Release documentation:
   and applying them in GS/OS using DeskMaker.
 - Credits and third-party license notices.
 
+RC4 RELEASE PREPARATION
+- Exclude private developer reference artwork from public builds.
+- Replace the Blue Noise threshold table with a reproducible original table;
+  Blue Noise output may differ from RC3. All creative filter algorithms retained.
+- Preserve the original application icon and RC3 channel path corrections.
+
 BETA STATUS
 Wallflower is beta software. Feedback, bug reports and suggestions
 are welcome.

@@ -1,35 +1,29 @@
-# Wallflower Beta 1.0.4 RC3 — building from source
-
-This directory contains the RC3 source review snapshot with the exact application icon and project setting restored by the Windows repair script. The C# and XAML files are unchanged from that snapshot. The corrected Windows executable was launched and an APF exported on Windows; CH.1/CH.2 Mosaic references and a Crossrunner export were tested on the preceding RC3 build. An independent reproducible build comparison has not been performed.
+# Wallflower Beta 1.0.4 RC4 — building from source
 
 ## Requirements
 
-- Windows 10 or 11 (x64), .NET 8 SDK with Windows desktop support.
-- Print Char 21 from Kreative Software. Obtain it separately from the creator: https://www.kreativekorp.com/software/fonts/apple2/ . Place the unmodified `PrintChar21.ttf` in `Fonts/`. The original license and credit are included there. `LocalAssets.sha256` records the exact font used in the tested build.
+- Windows 10 or 11 (x64) and .NET 8 SDK.
+- Obtain Print Char 21 from Kreative Software: https://www.kreativekorp.com/software/fonts/apple2/ . Put the unmodified `PrintChar21.ttf` in `Fonts/`. Keep its original license and credit. The exact tested font hash is in `LocalAssets.sha256`.
 
-The project branding PNG files and restored Windows icon are included. Reference artwork is intentionally not included in this source snapshot pending redistribution review. It is not required to compile the project; developer reference comparisons need those files. Historical verification fixtures are also omitted; the verification script is retained for reference and requires its original fixtures.
-
-From PowerShell opened inside this directory:
+From PowerShell inside `src`:
 
 ```powershell
 dotnet build Wallflower.csproj -c Release
 dotnet run --project Wallflower.csproj -c Release --no-build
+dotnet publish Wallflower.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o ..\publish
 ```
 
-To publish a standalone Windows x64 executable:
+The original icon and logos are included. The new Blue Noise table is included, along with its deterministic standard-library generator (`python Core/GenerateBlueNoise32.py`). Its 1,024 unique UInt16 ranks are stored little-endian. SHA-256: `02e93d314cf8c97f7c2ff6b69526a1f052458c28b315b01c73ab22f1fb580ef2`.
 
-```powershell
-dotnet publish Wallflower.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o publish
-```
+Private reference artwork and historical image fixtures are excluded from public builds. They are not needed for filters, conversion, preview or export. Developer reference comparisons require separately authorized local reference files; developers may copy them into `StyleReferences` beside a local executable for private use. `Restore-LocalAssets.ps1` and `LocalAssets.sha256` are retained for maintainers who have the original private archive; they are optional and not necessary for public builds. Never redistribute artwork without permission. Historical verification fixtures are not shipped.
 
-For maintainers who already have the original private Preview 33 source archive, `Restore-LocalAssets.ps1 -SourceZip <path-to-original-archive>` restores the original font, reference artwork and historical fixtures with SHA-256 checks. Alternatively, if the corresponding release artwork is authorized for your use, copy its `StyleReferences` directory beside the project. Do not redistribute third-party materials without permission. The included core threshold-map resource also requires provenance confirmation before release.
+## RC4 changes
 
-## RC3 changes
-
-- CH.1 uses `StyleReferences/ChannelOne`, and CH.2 uses `StyleReferences/ChannelTwo`. Channels 3–5 are unchanged; CH.5 No Filter uses the original image.
-- RC3 version metadata and original application icon are present; Developer Tools are hidden by default.
-- No conversion engine or creative filter code changes relative to the reviewed RC3 source.
+- Public builds no longer include private reference artwork or historical verification fixtures.
+- Replaced the old Blue Noise table of unconfirmed provenance with a newly generated deterministic void-and-cluster threshold map. Only Blue Noise dithering output may differ; the conversion and filter algorithms are unchanged.
+- Preserved the original Windows icon, RC3 reference path corrections and hidden Developer Tools.
+- Updated RC version metadata. This candidate requires a fresh Windows build and smoke test.
 
 ## License
 
-See `LICENSE.txt` for the MIT terms applicable to the Wallflower code and documentation. Third-party resources retain their respective terms. The presence of project branding does not imply permission to impersonate MarchalSoftWorks. Confirm rights and asset provenance before public distribution.
+See `LICENSE.txt` for MIT terms. Third-party materials retain their respective terms.
